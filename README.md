@@ -1,5 +1,18 @@
 # estate-receipt-kernel
 
+**REPOSITORY FROZEN** - This repository is **frozen** as of commit `9b28a0453184792c4b2605721c0aebaae44bb983`.
+
+The canonical implementation now lives in **governed-receipt-spec** at [`estate_kernel.py`](https://github.com/szl-holdings/governed-receipt-spec/blob/edb06f7ecd007ea46da96dcc7ae53aae7dc741da/estate_kernel.py) (merged via [PR #80](https://github.com/szl-holdings/governed-receipt-spec/pull/80), commit `edb06f7ecd007ea46da96dcc7ae53aae7dc741da`).
+
+**Byte-for-byte equivalence verified**: the ERK `kernel.py` (git blob `b6c2fcca514f6dca092c67c62018ffc76d7f42b1`) and the GRS `estate_kernel.py` are identical at the git-object level.
+
+**No further development will occur here.** The frozen code remains runnable and reviewable in place for audit purposes. Allowed: freeze-notice documentation, security advisories pointing at the canonical GRS module, archival links. Prohibited: any behavioral change, new features, refactors, semantic dependency updates, code removal, interop/deployment/consumer claims, re-licensing.
+
+**Honest limits**: this kernel provides **record integrity only** via HMAC-SHA256 (a MAC, not a digital signature). It does **not** claim DSSE/in-toto wire-format interoperability, deployment authorization, or consumer attestation.
+
+**License**: Apache-2.0, Copyright 2026 SZL Holdings. Provenance: LAP176, F5-T1+T2 lever.
+
+
 Strict, fail-closed receipt verification kernel for the SZL Holdings estate.
 
 ## Scope (honest)
